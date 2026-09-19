@@ -58,6 +58,8 @@ detalle de la corrida en la pestaña
 [Actions](https://github.com/sofypr/TYVS-Taller_Pruebas_de_carga/actions)
 del repositorio.
 
+<img width="1919" height="819" alt="image" src="https://github.com/user-attachments/assets/ad25f758-d936-4923-a7c6-606a9799cc58" />
+
 ## Escenarios no ejecutados
 
 `spike` y `soak` quedaron fuera de esta entrega por límite de tiempo — ver
